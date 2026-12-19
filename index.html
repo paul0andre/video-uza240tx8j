@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Reel SouSmile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&family=Jost:wght@300;500&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root { --marrom:#1D130B; --creme:#F6EEE2; --ouro:#D9B877; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--marrom); color:var(--creme); font-family:"Jost",sans-serif; font-weight:300; }
+  main { max-width:460px; margin:0 auto; padding:28px 16px 40px; text-align:center; }
+  .fino { font-family:"Cormorant Garamond",serif; font-style:italic; font-size:26px; margin:0; }
+  h1 { font-family:"Playfair Display",serif; font-weight:600; font-size:44px; margin:2px 0 6px;
+       background:linear-gradient(180deg,#F8EBCB,#E6CB8E 48%,#B08A45); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .fio { width:60px; height:2px; background:var(--ouro); margin:0 auto 22px; }
+  .etapa { font-size:13px; letter-spacing:3px; color:var(--ouro); font-weight:500; margin:44px 0 6px; }
+  h2.sub { font-family:"Playfair Display",serif; font-weight:600; font-size:26px; color:#E6CB8E; margin:0 0 16px; }
+  video { width:100%; aspect-ratio:9/16; border-radius:14px; background:#000; display:block; box-shadow:0 10px 40px rgba(0,0,0,.45); }
+  .btn { display:block; margin:22px 0 10px; padding:17px; border-radius:40px; text-decoration:none; font-weight:500; font-size:17px; letter-spacing:1px;
+         color:var(--marrom); background:linear-gradient(180deg,#F8EBCB,#E6CB8E 48%,#B08A45); border:0; width:100%; font-family:inherit; cursor:pointer; }
+  .btn.sec { background:transparent; color:var(--ouro); border:1px solid var(--ouro); margin-top:0; }
+  .dica { font-size:14px; line-height:1.5; opacity:.8; margin-top:18px; }
+  .ass { font-size:13px; letter-spacing:2px; color:var(--ouro); margin-top:34px; }
+  .leg { text-align:left; background:rgba(246,238,226,.06); border:1px solid rgba(217,184,119,.35); border-radius:14px; padding:16px; margin-top:26px; }
+  .leg h3 { font-family:"Jost",sans-serif; font-weight:500; font-size:13px; letter-spacing:3px; color:#D9B877; margin:0 0 10px; }
+  .leg p { white-space:pre-line; font-size:15px; line-height:1.55; margin:0 0 12px; }
+  .copiar { font-family:"Jost",sans-serif; font-weight:500; font-size:14px; letter-spacing:1px; color:#1D130B; border:0; border-radius:30px; padding:10px 18px;
+            background:linear-gradient(180deg,#F8EBCB,#E6CB8E 48%,#B08A45); cursor:pointer; }
+  hr { border:0; height:1px; background:rgba(217,184,119,.3); margin:46px 0 0; }
+  .grade { display:grid; grid-template-columns:1fr 1fr; gap:14px 10px; margin-top:12px; }
+  .cp { position:relative; display:block; border-radius:12px; padding:6px; border:2px solid transparent; }
+  .cp:has(input:checked) { border-color:var(--ouro); background:rgba(217,184,119,.12); }
+  .cp input { position:absolute; top:14px; left:14px; width:26px; height:26px; accent-color:#D9B877; z-index:2; }
+  .cp img { width:100%; display:block; border-radius:9px; box-shadow:0 8px 24px rgba(0,0,0,.45); }
+  .cp span { display:block; font-size:13px; letter-spacing:1px; color:#D9B877; font-weight:500; margin:8px 0 4px; }
+  .mini { font-size:13px; color:var(--ouro); }
+  .envio { background:rgba(246,238,226,.06); border:1px solid rgba(217,184,119,.35); border-radius:14px; padding:16px; margin-top:20px; }
+  #resumo { font-size:15px; line-height:1.6; }
+</style>
+</head>
+<body>
+<main>
+  <p class="fino">novidade no consultório</p>
+  <h1>Reel SouSmile</h1>
+  <div class="fio"></div>
+  <p class="dica" style="margin:0 0 20px">Assista ao vídeo, escolha a capa preferida e, no fim, toque em <b>Enviar escolha pelo WhatsApp</b>.</p>
+  <video src="reel-sousmile.mp4" poster="capas/capa-A.jpg" controls playsinline preload="metadata"></video>
+  <a class="btn" href="reel-sousmile.mp4" download="reel-sousmile.mp4">Baixar vídeo (com música)</a>
+  <a class="btn sec" href="reel-sousmile-sem-musica.mp4" download="reel-sousmile-sem-musica.mp4">Baixar sem música</a>
+  <button class="btn sec share" data-arq="reel-sousmile.mp4" hidden>Compartilhar / salvar no celular</button>
+  <p class="dica">35 segundos · vertical 1080×1920.</p>
+  <hr>
+  <p class="etapa">CAPAS</p>
+  <p class="dica" style="margin-top:0">Toque no círculo para marcar a escolhida. Toque na imagem para ver grande.</p>
+  <div class="grade"><label class="cp"><input type="radio" name="capa" value="A"><a href="capas/capa-A.jpg" target="_blank"><img loading="lazy" src="capas/p-capa-A.jpg" alt="Capa A"></a><span>A · Foto original</span><a class="mini" href="capas/capa-A.jpg" download="capa-sousmile-A.jpg">Baixar</a></label><label class="cp"><input type="radio" name="capa" value="B"><a href="capas/capa-B.jpg" target="_blank"><img loading="lazy" src="capas/p-capa-B.jpg" alt="Capa B"></a><span>B · Foto · escuro</span><a class="mini" href="capas/capa-B.jpg" download="capa-sousmile-B.jpg">Baixar</a></label><label class="cp"><input type="radio" name="capa" value="C"><a href="capas/capa-C.jpg" target="_blank"><img loading="lazy" src="capas/p-capa-C.jpg" alt="Capa C"></a><span>C · Foto · claro</span><a class="mini" href="capas/capa-C.jpg" download="capa-sousmile-C.jpg">Baixar</a></label><label class="cp"><input type="radio" name="capa" value="D"><a href="capas/capa-D.jpg" target="_blank"><img loading="lazy" src="capas/p-capa-D.jpg" alt="Capa D"></a><span>D · Sem foto</span><a class="mini" href="capas/capa-D.jpg" download="capa-sousmile-D.jpg">Baixar</a></label></div>
+  <div class="leg"><h3>LEGENDA SUGERIDA</h3><p id="l1">Novidade no consultório 🤍
+
+Agora sou parceira da SouSmile, que trabalha com alinhadores transparentes para alinhar os dentes com discrição e conforto.
+
+Quer saber se os alinhadores são indicados para você? Me chame no Direct ou no WhatsApp (88) 92001-8454 e agende a sua avaliação.
+
+Dra. Ana Beatriz Barros | Cirurgiã-Dentista | CRO-CE 18526</p><button class="copiar" data-alvo="l1">Copiar legenda</button></div>
+  <hr>
+  <p class="etapa">SUA ESCOLHA</p>
+  <div class="envio"><p id="resumo">Nenhuma capa marcada ainda.</p>
+  <a class="btn" id="zap" href="#">Enviar escolha pelo WhatsApp</a></div>
+  <p class="dica">Ao postar o Reel, toque em “Editar capa” e escolha “Adicionar da galeria”.<br>Para usar uma música do Instagram, baixe a versão <b>sem música</b>.<br>No iPhone, se o download não começar, toque em <b>Compartilhar / salvar</b> e escolha “Salvar vídeo”.</p>
+  <p class="ass">@biabarros.oficial</p>
+</main>
+<script>
+  const NOM={A:"Foto original",B:"Foto · escuro",C:"Foto · claro",D:"Sem foto"};
+  function texto() { const r=document.querySelector('input[name=capa]:checked'); return r ? 'Capa '+r.value+' ('+NOM[r.value]+')' : 'Nenhuma capa marcada ainda.'; }
+  function atualiza() { document.getElementById('resumo').innerText = texto(); }
+  document.querySelectorAll('.cp input').forEach(i => i.addEventListener('change', atualiza));
+  document.getElementById('zap').addEventListener('click', e => {
+    e.preventDefault();
+    location.href = 'https://wa.me/5588997017978?text=' + encodeURIComponent('Reel SouSmile:\n' + texto());
+  });
+  if (navigator.canShare) document.querySelectorAll('.share').forEach(b => {
+    b.hidden = false;
+    b.addEventListener('click', async () => {
+      const arq = b.dataset.arq; b.textContent = 'Preparando…';
+      try {
+        const blob = await (await fetch(arq)).blob();
+        const f = new File([blob], arq, { type: 'video/mp4' });
+        if (navigator.canShare({ files: [f] })) await navigator.share({ files: [f] });
+        else location.href = arq;
+      } catch (err) {}
+      b.textContent = 'Compartilhar / salvar no celular';
+    });
+  });
+  document.querySelectorAll('.copiar').forEach(bt => bt.addEventListener('click', async () => {
+    const t = document.getElementById(bt.dataset.alvo).innerText;
+    try { await navigator.clipboard.writeText(t); }
+    catch (e) { const a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
+    bt.textContent = 'Copiada ✓'; setTimeout(() => bt.textContent = 'Copiar legenda', 2000);
+  }));
+</script>
+</body>
+</html>
